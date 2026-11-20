@@ -16,6 +16,13 @@
 - [x] Agents auf Copilot erstellen
 
 **13.11**
-- [ ] An projekt weiterarbeiten
-- [ ] Modul 162
-- [ ] Freifächer anschauen
+- [x] An projekt weiterarbeiten
+- [x] Modul 162
+- [x] Freifächer anschauen
+
+**20.11**
+- [ ] Projekt- Draft erstellen
+- [ ] Testprotokoll erledigen
+- [ ] GitHub Copilot kennenlernen
+
+
