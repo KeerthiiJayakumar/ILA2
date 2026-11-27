@@ -21,8 +21,16 @@
 - [x] Freifächer anschauen
 
 **20.11**
-- [ ] Projekt- Draft erstellen
-- [ ] Testprotokoll erledigen
-- [ ] GitHub Copilot kennenlernen
+- [X] Projekt- Draft erstellen
+- [X] Testprotokoll erledigen
+- [X] GitHub Copilot kennenlernen
+
+**27.11**
+- [ ] PPP erstellen für Vortrag
+- [ ] Weiter an Modul 162 arbeiten
+- [ ] Freifächer anschauen
+
+
+
 
 
