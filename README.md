@@ -26,10 +26,13 @@
 - [X] GitHub Copilot kennenlernen
 
 **27.11**
-- [ ] PPP erstellen für Vortrag
-- [ ] Weiter an Modul 162 arbeiten
-- [ ] Freifächer anschauen
+- [x] PPP erstellen für Vortrag
+- [x] Weiter an Modul 162 arbeiten
+- [x] Freifächer anschauen
 
+**04.12**
+- [ ] Ein Kolleg vom Ausland helfen seine WhatsApp zu kriegen
+- [ ] Portofolio Beitrag Modul 162
 
 
 
