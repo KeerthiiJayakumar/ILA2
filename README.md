@@ -31,9 +31,12 @@
 - [x] Freifächer anschauen
 
 **04.12**
-- [ ] Ein Kolleg vom Ausland helfen seine WhatsApp zu kriegen
-- [ ] Portofolio Beitrag Modul 162
+- [x] Ein Kolleg vom Ausland helfen seine WhatsApp zu kriegen
+- [x] Portofolio Beitrag Modul 162
 
-
+**11.12**
+- [ ] An den Protfolio Beitrag weiterarbeiten
+- [ ] Modul 162 abschliessen
+- [ ] Meine Files ordnen 
 
 
