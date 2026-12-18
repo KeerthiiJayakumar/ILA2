@@ -35,8 +35,11 @@
 - [x] Portofolio Beitrag Modul 162
 
 **11.12**
-- [ ] An den Protfolio Beitrag weiterarbeiten
-- [ ] Modul 162 abschliessen
-- [ ] Meine Files ordnen 
+- [x] An den Protfolio Beitrag weiterarbeiten
+- [x] Modul 162 abschliessen
+- [x] Meine Files ordnen 
 
+**18.12**
+- [ ] Lernen wie man eine handy rightig verpackt und verschickt
+- [ ] An meine neue applikation weiter arbeiten (yearly planner
 
